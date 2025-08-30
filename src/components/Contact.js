@@ -37,20 +37,20 @@ const Contact = () => {
         <input type="text" name="user_name" placeholder="Your name" required />
         <label>Email</label>
         <input type="email" name="user_email" placeholder="Your email" required />
-        <i>phanindrakondepu@gmail.com</i>
+        <i>manikanta.ch100@gmail.com</i>
         <label>Message</label>
         <textarea name="message" placeholder="Send description with your email" required />
         <input type="submit" value="Send" className="button2" />
       </form>
       {successMessage && <p>{successMessage}</p>}
       <div className="social-media">
-            <a href="https://www.linkedin.com/in/phanindra-kondepu-50167a25a/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/chappidi-naga-manikanta-9749642b1/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin className="social-icon" />
             </a>
-            <a href="https://www.instagram.com/phani_online_/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.instagram.com/mani_rocky.8/" target="_blank" rel="noopener noreferrer">
               <FaInstagram className="social-icon" />
             </a>
-            <a href="https://x.com/Phani_online__" target="_blank" rel="noopener noreferrer">
+            <a href="https://x.com/ch05252250" target="_blank" rel="noopener noreferrer">
               <FaTwitter className="social-icon" />
             </a>
             <a href="https://www.youtube.com/@PhaniTechSpark123" target="_blank" rel="noopener noreferrer">

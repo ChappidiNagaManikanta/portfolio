@@ -1,14 +1,14 @@
 import React from 'react';
 import './Certificates.css'; // Import the CSS file
 
-import profile from './internship.png'; // Ensure you have this image in the right path
-import resumeFile from './cloud virtual internship.pdf'; 
+import profile from './intern.png'; // Ensure you have this image in the right path
+import resumeFile from 'file:///C:/Users/manik/OneDrive/Desktop/Prodigy/Prodigy%20InfoTech%20Certificate.pdf'; 
 
 const certificates = [
   {
     image: profile, // Use the imported image variable
-    title: 'AWS Certified Cloud Practitioner',
-    description: 'Certified AWS Cloud Practitioner. This certification validates the ability to identify and define AWS cloud services and their common use cases. It covers the basics of cloud infrastructure, key services on the AWS platform, security, and architectural best practices. Ideal for those looking to demonstrate an overall understanding of the AWS Cloud.',
+    title: 'Web Development',
+    description: 'I have chosen web development and successfully completed four out of five tasks using HTML, CSS, and JavaScript. My projects include a responsive landing page, a stopwatch web application, a personal portfolio, and a weather app, all implemented as real-time applications. My experience with web development at Prodigy InfoTech has been truly amazing.',
     file: resumeFile // Use the imported file variable
   },
   // Add more certificates as needed
@@ -30,10 +30,7 @@ const Certificate = () => {
           </div>
         </div>
       ))}
-      <div className="upload-section">
-        <input type="file" className="file-input" />
-        <button className="upload-button">Upload Certificate</button>
-      </div>
+      
     </div>
   );
 };

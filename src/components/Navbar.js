@@ -2,7 +2,7 @@ import React from 'react';
 import { NavLink } from 'react-router-dom';
 import './navbar.css';
 import {FaInstagram } from 'react-icons/fa';
-import profilePic from './phani.jpg'; // Import the image
+import profilePic from './mani.jpeg'; // Import the image
 import { FaLinkedin } from 'react-icons/fa'; // Importing icons
 
 
@@ -33,10 +33,11 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="nav-right">
-            <a href="https://www.linkedin.com/in/phanindra-kondepu-50167a25a/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/chappidi-naga-manikanta-9749642b1/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin className="social-icon" />
             </a>
-        <a href="https://www.instagram.com/phani_online_/" className="nav-link nav-icon" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/mani_rocky.8/
+" className="nav-link nav-icon" target="_blank" rel="noopener noreferrer">
           <FaInstagram />
         </a>
        
